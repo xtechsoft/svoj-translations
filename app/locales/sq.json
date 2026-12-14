@@ -1,10 +1,10 @@
 {
     "home": {
         "hero": {
-            "title": "Njoftime falas në Shqipëri",
+            "title": "Njoftime falas në {{countryName}}",
             "sub": "Blini, shisni dhe jepni me qira — automjete, pasuri të paluajtshme, mobilie, pajisje elektronike dhe më shumë. Postimi është falas.",
             "searchPlaceholder": "What are you looking for? e.g. Golf 7, 2-bed flat…",
-            "allCities": "E gjithë Shqipëria",
+            "allCities": "E gjithë {{countryName}}",
             "cityLabel": "Qytet",
             "searchLabel": "Kërko",
             "storeTitle": "A jeni shitës?",
@@ -2428,7 +2428,10 @@
     },
     "compare": {
         "cta": "Krahaso",
-        "bar": { "count": "Krahaso ({n})", "clear": "Pastro" },
+        "bar": {
+            "count": "Krahaso ({n})",
+            "clear": "Pastro"
+        },
         "title": "Krahasimi i njoftimeve",
         "differsOnly": "Shfaq vetëm dallimet",
         "sameCategoryOnly": "Mund të krahasohen vetëm njoftimet nga e njëjta kategori",
@@ -2503,12 +2506,7 @@
     "listingStrength": {
         "title": "Listing strength",
         "intro": "Detailed listings are shown higher in the lists and get more attention.",
-        "levels": [
-            "Weak",
-            "Fair",
-            "Good",
-            "Great"
-        ],
+        "levels": ["Weak", "Fair", "Good", "Great"],
         "photosTodo": "Add {n} more photos — clear, real photos move your listing up.",
         "photosDone": "Great, you have enough photos.",
         "text": "Title and description",
