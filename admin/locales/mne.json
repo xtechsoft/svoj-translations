@@ -2302,7 +2302,19 @@
         "selectLanguage": "Izaberi jezik",
         "language": "Jezik",
         "eventSoundOn": "Zvuk obavještenja: uključen (novi oglas/plaćanje/prijava/podrška)",
-        "eventSoundOff": "Zvuk obavještenja: isključen"
+        "eventSoundOff": "Zvuk obavještenja: isključen",
+        "eventSound": "Zvuk obavještenja",
+        "eventSoundActive": "Uključen",
+        "eventSoundMuted": "Isključen",
+        "eventSoundHint": "Odabir zvuka pušta probu; izbor se čuva u ovom pregledaču.",
+        "sound": {
+            "soft": "Mekani dvoton",
+            "ping": "Jedan ping",
+            "dingdong": "Ding-dong",
+            "arpeggio": "Tri note",
+            "bell": "Zvono",
+            "pop": "Pop"
+        }
     },
     "nav": {
         "groups": {

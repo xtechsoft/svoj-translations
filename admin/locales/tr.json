@@ -2302,7 +2302,19 @@
         "selectLanguage": "Dil seçin",
         "language": "Dil",
         "eventSoundOn": "Bildirim sesi: açık (yeni ilan/ödeme/şikayet/destek)",
-        "eventSoundOff": "Bildirim sesi: kapalı"
+        "eventSoundOff": "Bildirim sesi: kapalı",
+        "eventSound": "Bildirim sesi",
+        "eventSoundActive": "Açık",
+        "eventSoundMuted": "Kapalı",
+        "eventSoundHint": "Bir ses seçince önizleme çalar; seçim bu tarayıcıda kalır.",
+        "sound": {
+            "soft": "Yumuşak çift ton",
+            "ping": "Tek ping",
+            "dingdong": "Ding-dong",
+            "arpeggio": "Üç nota",
+            "bell": "Çan",
+            "pop": "Pop"
+        }
     },
     "nav": {
         "groups": {

@@ -2302,7 +2302,19 @@
         "selectLanguage": "Select language",
         "language": "Language",
         "eventSoundOn": "Notification sound: on (new listing/payment/complaint/support)",
-        "eventSoundOff": "Notification sound: off"
+        "eventSoundOff": "Notification sound: off",
+        "eventSound": "Notification sound",
+        "eventSoundActive": "On",
+        "eventSoundMuted": "Off",
+        "eventSoundHint": "Selecting a sound plays a preview; the choice is saved in this browser.",
+        "sound": {
+            "soft": "Soft two-tone",
+            "ping": "Single ping",
+            "dingdong": "Ding-dong",
+            "arpeggio": "Three notes",
+            "bell": "Bell",
+            "pop": "Pop"
+        }
     },
     "nav": {
         "groups": {
