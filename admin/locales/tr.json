@@ -6433,6 +6433,33 @@
         "saveFailed": "Kaydedilemedi.",
         "deleteFailed": "Silinemedi."
     },
+    "listingFunnel": {
+        "title": "İlan-verme hunisi",
+        "subtitle": "Kullanıcıların ilan verirken hangi adımda takıldığını gösterir.",
+        "lastDays": "Son {{n}} gün",
+        "loadFailed": "Huni verisi yüklenemedi.",
+        "noData": "Bu dönemde veri yok.",
+        "noStuck": "Takılan taslak yok.",
+        "step": {
+            "created": "Açıldı",
+            "details": "Detay girildi",
+            "photos": "Fotoğraf eklendi",
+            "published": "Yayınlandı"
+        },
+        "ofPrev": "önceki adıma göre",
+        "drop": "düşüş",
+        "conversion": "Dönüşüm oranı",
+        "conversionSub": "{{p}} / {{c}} ilan yayınlandı",
+        "abandonTitle": "Terk noktaları",
+        "abandonHint": "Hâlâ taslak olan ilanlar nerede takıldı (son ~24 saat).",
+        "abandoned": "Terk (son ~24s)",
+        "stuck": {
+            "onlyCategory": "Yalnız kategori",
+            "detailsNoPhotos": "Detay var, foto yok",
+            "photosUnpublished": "Foto var, yayınlanmamış"
+        },
+        "note": "Terk/takılma sayıları yalnız son ~24 saati yansıtır (yarım taslaklar 24 saatte otomatik temizlenir). \"Açıldı\" ve \"Yayınlandı\" tüm dönemi doğru sayar — bu huni \"şu an nerede takılıyorlar\" fotoğrafıdır, uzun-dönem trend değil."
+    },
     "listingReports": {
         "title": "İlan Raporları",
         "description": "İlan durumları, deaktivasyon sebepleri ve kategori/marka kırılımı.",

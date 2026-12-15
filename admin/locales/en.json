@@ -6433,6 +6433,33 @@
         "saveFailed": "Could not save.",
         "deleteFailed": "Could not delete."
     },
+    "listingFunnel": {
+        "title": "Listing creation funnel",
+        "subtitle": "Shows which step users get stuck on while posting a listing.",
+        "lastDays": "Last {{n}} days",
+        "loadFailed": "Could not load funnel data.",
+        "noData": "No data for this period.",
+        "noStuck": "No stuck drafts.",
+        "step": {
+            "created": "Started",
+            "details": "Details entered",
+            "photos": "Photo added",
+            "published": "Published"
+        },
+        "ofPrev": "of previous step",
+        "drop": "drop",
+        "conversion": "Conversion rate",
+        "conversionSub": "{{p}} / {{c}} listings published",
+        "abandonTitle": "Abandonment points",
+        "abandonHint": "Where still-draft listings got stuck (last ~24h).",
+        "abandoned": "Abandoned (last ~24h)",
+        "stuck": {
+            "onlyCategory": "Category only",
+            "detailsNoPhotos": "Details, no photos",
+            "photosUnpublished": "Photos, unpublished"
+        },
+        "note": "Abandonment/stuck counts reflect only the last ~24 hours (half-finished drafts are auto-cleaned after 24h). \"Started\" and \"Published\" count the full period correctly — this funnel is a snapshot of \"where they're stuck now\", not a long-term trend."
+    },
     "listingReports": {
         "title": "Listing Reports",
         "description": "Listing statuses, deactivation reasons and category/brand breakdown.",

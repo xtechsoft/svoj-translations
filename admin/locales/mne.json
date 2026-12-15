@@ -6433,6 +6433,33 @@
         "saveFailed": "Čuvanje nije uspjelo.",
         "deleteFailed": "Brisanje nije uspjelo."
     },
+    "listingFunnel": {
+        "title": "Lijevak objave oglasa",
+        "subtitle": "Prikazuje na kom koraku korisnici zapnu pri objavi oglasa.",
+        "lastDays": "Zadnjih {{n}} dana",
+        "loadFailed": "Podaci lijevka se ne mogu učitati.",
+        "noData": "Nema podataka za ovaj period.",
+        "noStuck": "Nema zaglavljenih nacrta.",
+        "step": {
+            "created": "Započeto",
+            "details": "Unijeti detalji",
+            "photos": "Dodata fotografija",
+            "published": "Objavljeno"
+        },
+        "ofPrev": "u odnosu na prethodni korak",
+        "drop": "pad",
+        "conversion": "Stopa konverzije",
+        "conversionSub": "{{p}} / {{c}} oglasa objavljeno",
+        "abandonTitle": "Tačke napuštanja",
+        "abandonHint": "Gdje su oglasi koji su još nacrti zapeli (zadnjih ~24h).",
+        "abandoned": "Napušteno (zadnjih ~24h)",
+        "stuck": {
+            "onlyCategory": "Samo kategorija",
+            "detailsNoPhotos": "Detalji, bez fotografija",
+            "photosUnpublished": "Fotografije, neobjavljeno"
+        },
+        "note": "Brojevi napuštanja/zaglavljivanja odražavaju samo zadnjih ~24 sata (nedovršeni nacrti se automatski brišu nakon 24h). \"Započeto\" i \"Objavljeno\" tačno broje cijeli period — ovaj lijevak je snimak \"gdje trenutno zapinju\", ne dugoročni trend."
+    },
     "listingReports": {
         "title": "Izvještaji o oglasima",
         "description": "Statusi oglasa, razlozi deaktivacije i raščlamba po kategoriji/brendu.",
