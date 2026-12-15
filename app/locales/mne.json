@@ -2077,6 +2077,7 @@
         }
     },
     "listingEditor": {
+        "uploadRetry": "Pokušaj ponovo",
         "catNotLeaf": "Molimo izaberite krajnju (najspecifičniju) kategoriju.",
         "catNotLeafCta": "Izaberi kategoriju",
         "title": "Uredi oglas",

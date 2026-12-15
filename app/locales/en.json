@@ -2077,6 +2077,7 @@
         }
     },
     "listingEditor": {
+        "uploadRetry": "Try again",
         "catNotLeaf": "Please select a leaf (most specific) category.",
         "catNotLeafCta": "Choose category",
         "title": "Edit Listing",

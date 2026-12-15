@@ -2077,6 +2077,7 @@
         }
     },
     "listingEditor": {
+        "uploadRetry": "Tekrar dene",
         "catNotLeaf": "Lütfen en alt (uç) kategoriyi seçin.",
         "catNotLeafCta": "Kategoriyi seç",
         "title": "İlanı Düzenle",
