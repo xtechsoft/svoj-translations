@@ -895,6 +895,92 @@
         "removedFormat": "{{format}} obrisano",
         "format": { "story": "Story", "post": "Objava", "carousel": "Karusel" }
     },
+    "categoryMove": {
+        "title": "Premjesti oglase u drugu kategoriju",
+        "description": "Grupno premjesti sve oglase iz jedne kategorije u drugu (održavanje taksonomije).",
+        "noPermission": "Nemate dozvolu za ovu radnju.",
+        "source": "Izvorna kategorija",
+        "sourceHint": "Kategorija čiji se oglasi premještaju (izaberite do lista).",
+        "target": "Ciljna kategorija",
+        "targetHint": "Kategorija u koju se oglasi premještaju — mora biti dodjeljiva oglasu (list).",
+        "preview": "Pregled",
+        "move": "Premjesti",
+        "confirmMove": "Da, premjesti",
+        "previewTitle": "Pregled",
+        "resultMoved": "{{n}} oglasa će biti premješteno {{source}} → {{target}}.",
+        "resultPruned": "{{n}} vrijednosti atributa će biti obrisano (atributi kojih nema u ciljnoj kategoriji).",
+        "noListings": "Nema oglasa za premještanje u ovoj kategoriji.",
+        "success": "{{n}} oglasa premješteno, {{p}} vrijednosti atributa uklonjeno.",
+        "confirmTitle": "Potvrdi premještanje",
+        "confirmBody": "Ovo će premjestiti {{n}} oglasa i trajno obrisati {{p}} vrijednosti atributa. Nije moguće poništiti.",
+        "err": {
+            "sameCategory": "Izvorna i ciljna kategorija ne mogu biti iste.",
+            "invalidTarget": "Ciljna kategorija mora biti kategorija kojoj se oglas može dodijeliti.",
+            "invalidSource": "Nevažeća izvorna kategorija.",
+            "generic": "Radnja nije uspjela."
+        },
+        "note": {
+            "allStatuses": "Svi statusi se premještaju (nacrt/na čekanju/aktivan/prodato; obrisani izuzeti); status se ne mijenja.",
+            "pruning": "Vrijednosti atributa kojih nema u ciljnoj kategoriji se brišu; zajednički atributi ostaju.",
+            "history": "Istorija svakog premještenog oglasa bilježi 'Kategorija: stara putanja → nova putanja'.",
+            "counters": "Brojači liste/faseta se ažuriraju za ~60s (možda ne odmah)."
+        }
+    },
+    "searchSynonyms": {
+        "title": "Sinonimi pretrage",
+        "description": "Povežite termine koje korisnici upisuju sa proširenjima koja se dodaju u pretragu. Izmjene se odmah primjenjuju na pretragu.",
+        "noPermission": "Nemate dozvolu za pregled ove stranice.",
+        "new": "Novi sinonim",
+        "loadError": "Sinonimi se ne mogu učitati.",
+        "empty": "Nema pronađenih sinonima.",
+        "filter": {
+            "locale": "Jezik",
+            "allLocales": "Svi jezici",
+            "search": "Pretraga",
+            "searchPlaceholder": "Traži po terminu ili proširenju…"
+        },
+        "col": {
+            "locale": "Jezik",
+            "term": "Termin",
+            "expansions": "Proširenja",
+            "direction": "Smjer",
+            "actions": "Radnje"
+        },
+        "direction": {
+            "bi": "Dvosmjerno",
+            "uni": "Jednosmjerno"
+        },
+        "form": {
+            "createTitle": "Novi sinonim",
+            "editTitle": "Izmijeni sinonim",
+            "locale": "Jezik",
+            "term": "Termin",
+            "termPlaceholder": "npr. garderoba",
+            "termHint": "Riječ koju korisnik upisuje. Kombinacija jezik + termin je jedinstvena.",
+            "expansions": "Proširenja",
+            "expansionsPlaceholder": "Upišite i pritisnite Enter…",
+            "expansionsHint": "Proširenje(a) koja se dodaju u pretragu. Potrebno je najmanje jedno; može ih biti više.",
+            "bidirectional": "Dvosmjerno",
+            "bidirectionalHint": "Ako je uključeno, pretraga proširenja traži i termin (kola ↔ auto). Ako je isključeno, samo termin → proširenje (reno → renault)."
+        },
+        "delete": {
+            "title": "Obriši sinonim",
+            "body": "Sinonim \"{{term}}\" će biti obrisan. Ova radnja se ne može poništiti."
+        },
+        "note": {
+            "live": "Izmjene se odmah primjenjuju na pretragu (backend osvježava indeks pri svakom čuvanju).",
+            "diacritics": "Dijakritici nijesu bitni: backend normalizuje oblike kao \"pežo\"/\"pezo\"; termin/proširenje pišite prirodno.",
+            "direction": "Većina žargonskih/brendiranih termina je jednosmjerna (reno → renault); ekvivalentne riječi se postavljaju kao dvosmjerne (kola ↔ auto)."
+        },
+        "err": {
+            "termRequired": "Termin je obavezan.",
+            "duplicateTerm": "Ovaj termin već postoji za ovaj jezik.",
+            "expansionsRequired": "Potrebno je najmanje jedno proširenje.",
+            "invalidId": "Nevažeći zapis.",
+            "notFound": "Zapis nije pronađen.",
+            "generic": "Radnja nije uspjela."
+        }
+    },
     "lena": {
         "chatTitle": "{{name}} razgovori",
         "chatDescription": "Korišćenje {{name}} razgovora, trošak i signali potražnje.",
@@ -2240,6 +2326,7 @@
         "staticPages": "Statične stranice",
         "categories": "Kategorije",
         "featuredCategories": "Istaknute kategorije",
+        "categoryMoveListings": "Premjesti oglase",
         "slider": "Slajder",
         "attributes": "Karakteristike",
         "users": "Korisnici",
@@ -2264,6 +2351,7 @@
         "reports": "Prijave",
         "reportReports": "Izvještaji prijava",
         "attributeRequests": "Zahtjevi za opcije",
+        "searchSynonyms": "Sinonimi pretrage",
         "messages": "Nadzor poruka",
         "reviews": "Recenzije",
         "compareAiReport": "{{name}} izvještaj",

@@ -895,6 +895,92 @@
         "removedFormat": "{{format}} silindi",
         "format": { "story": "Story", "post": "Post", "carousel": "Carousel" }
     },
+    "categoryMove": {
+        "title": "İlanları Başka Kategoriye Taşı",
+        "description": "Bir kategorideki tüm ilanları başka bir kategoriye toplu taşı (taksonomi bakımı).",
+        "noPermission": "Bu işlem için yetkiniz yok.",
+        "source": "Kaynak kategori",
+        "sourceHint": "İlanları taşınacak kategori (yaprağa kadar seçin).",
+        "target": "Hedef kategori",
+        "targetHint": "İlanların taşınacağı kategori — ilan atanabilir (yaprak) olmalı.",
+        "preview": "Önizle",
+        "move": "Taşı",
+        "confirmMove": "Evet, taşı",
+        "previewTitle": "Önizleme",
+        "resultMoved": "{{n}} ilan {{source}} → {{target}} taşınacak.",
+        "resultPruned": "{{n}} öznitelik değeri silinecek (hedef kategoride karşılığı olmayan özellikler).",
+        "noListings": "Bu kategoride taşınacak ilan yok.",
+        "success": "{{n}} ilan taşındı, {{p}} öznitelik değeri budandı.",
+        "confirmTitle": "Taşımayı onayla",
+        "confirmBody": "Bu işlem {{n}} ilanı taşıyacak ve {{p}} öznitelik değerini kalıcı olarak silecek. Geri alınamaz.",
+        "err": {
+            "sameCategory": "Kaynak ve hedef kategori aynı olamaz.",
+            "invalidTarget": "Hedef kategori ilan atanabilir bir kategori olmalı.",
+            "invalidSource": "Geçersiz kaynak kategori.",
+            "generic": "İşlem başarısız."
+        },
+        "note": {
+            "allStatuses": "Tüm statüler taşınır (taslak/onay-bekleyen/aktif/satıldı; silinmişler hariç); statü değişmez.",
+            "pruning": "Hedef kategoride olmayan öznitelik değerleri silinir, ortak özellikler korunur.",
+            "history": "Her taşınan ilanın geçmişine 'Kategori: eski yol → yeni yol' yazılır.",
+            "counters": "Liste/facet sayaçları ~60 sn içinde güncellenir (anlık olmayabilir)."
+        }
+    },
+    "searchSynonyms": {
+        "title": "Arama Eş Anlamlıları",
+        "description": "Kullanıcının yazdığı terimleri aramaya eklenecek karşılıklarla eşleyin. Değişiklikler aramaya anında yansır.",
+        "noPermission": "Bu sayfayı görüntüleme yetkiniz yok.",
+        "new": "Yeni Eş Anlamlı",
+        "loadError": "Eş anlamlılar yüklenemedi.",
+        "empty": "Eş anlamlı bulunamadı.",
+        "filter": {
+            "locale": "Dil",
+            "allLocales": "Tüm diller",
+            "search": "Ara",
+            "searchPlaceholder": "Terim veya karşılıkta ara…"
+        },
+        "col": {
+            "locale": "Dil",
+            "term": "Terim",
+            "expansions": "Karşılıklar",
+            "direction": "Yön",
+            "actions": "İşlemler"
+        },
+        "direction": {
+            "bi": "Çift yönlü",
+            "uni": "Tek yönlü"
+        },
+        "form": {
+            "createTitle": "Yeni Eş Anlamlı",
+            "editTitle": "Eş Anlamlıyı Düzenle",
+            "locale": "Dil",
+            "term": "Terim",
+            "termPlaceholder": "ör. garderoba",
+            "termHint": "Kullanıcının yazdığı kelime. Dil + terim benzersizdir.",
+            "expansions": "Karşılıklar",
+            "expansionsPlaceholder": "Yaz ve Enter'a bas…",
+            "expansionsHint": "Aramaya eklenecek karşılık(lar). En az bir tane gerekir; birden fazla olabilir.",
+            "bidirectional": "Çift yönlü",
+            "bidirectionalHint": "Açıksa karşılık aranınca terim de aranır (kola ↔ auto). Kapalıysa yalnız terim → karşılık (reno → renault)."
+        },
+        "delete": {
+            "title": "Eş Anlamlıyı Sil",
+            "body": "\"{{term}}\" eş anlamlısı silinecek. Bu işlem geri alınamaz."
+        },
+        "note": {
+            "live": "Değişiklikler aramaya anında yansır (backend index'i her kayıtta tazeler).",
+            "diacritics": "Diakritikler önemli değil: backend \"pežo\"/\"pezo\" gibi yazımları normalize eder; terim/karşılığı doğal yazabilirsiniz.",
+            "direction": "Çoğu argo/marka tek yönlüdür (reno → renault); eşdeğer sözcükler çift yönlü yapılır (kola ↔ auto)."
+        },
+        "err": {
+            "termRequired": "Terim gereklidir.",
+            "duplicateTerm": "Bu dilde bu terim zaten var.",
+            "expansionsRequired": "En az bir karşılık gereklidir.",
+            "invalidId": "Geçersiz kayıt.",
+            "notFound": "Kayıt bulunamadı.",
+            "generic": "İşlem başarısız."
+        }
+    },
     "lena": {
         "chatTitle": "{{name}} Sohbetleri",
         "chatDescription": "{{name}} sohbet kullanımı, maliyet ve talep sinyalleri.",
@@ -2240,6 +2326,7 @@
         "staticPages": "Sabit Sayfalar",
         "categories": "Kategoriler",
         "featuredCategories": "Öne Çıkan Kategoriler",
+        "categoryMoveListings": "İlanları Taşı",
         "slider": "Slider",
         "attributes": "Özellikler",
         "users": "Kullanıcılar",
@@ -2264,6 +2351,7 @@
         "reports": "Şikayetler",
         "reportReports": "Şikayet Raporları",
         "attributeRequests": "Seçenek Talepleri",
+        "searchSynonyms": "Arama Eş Anlamlıları",
         "messages": "Mesaj Denetimi",
         "reviews": "Değerlendirmeler",
         "compareAiReport": "{{name}} Raporu",

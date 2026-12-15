@@ -895,6 +895,92 @@
         "removedFormat": "{{format}} removed",
         "format": { "story": "Story", "post": "Post", "carousel": "Carousel" }
     },
+    "categoryMove": {
+        "title": "Move Listings to Another Category",
+        "description": "Bulk-move all listings from one category to another (taxonomy maintenance).",
+        "noPermission": "You don't have permission for this action.",
+        "source": "Source category",
+        "sourceHint": "Category whose listings will be moved (select down to a leaf).",
+        "target": "Target category",
+        "targetHint": "Category to move listings into — must be listing-assignable (a leaf).",
+        "preview": "Preview",
+        "move": "Move",
+        "confirmMove": "Yes, move",
+        "previewTitle": "Preview",
+        "resultMoved": "{{n}} listings will move {{source}} → {{target}}.",
+        "resultPruned": "{{n}} attribute values will be deleted (attributes not present on the target category).",
+        "noListings": "No listings to move in this category.",
+        "success": "{{n}} listings moved, {{p}} attribute values pruned.",
+        "confirmTitle": "Confirm move",
+        "confirmBody": "This will move {{n}} listings and permanently delete {{p}} attribute values. This cannot be undone.",
+        "err": {
+            "sameCategory": "Source and target category cannot be the same.",
+            "invalidTarget": "Target category must be a listing-assignable category.",
+            "invalidSource": "Invalid source category.",
+            "generic": "Operation failed."
+        },
+        "note": {
+            "allStatuses": "All statuses are moved (draft/pending/active/sold; deleted excluded); status does not change.",
+            "pruning": "Attribute values not on the target category are deleted; shared attributes are kept.",
+            "history": "Each moved listing's history records 'Category: old path → new path'.",
+            "counters": "List/facet counts update within ~60s (may not be instant)."
+        }
+    },
+    "searchSynonyms": {
+        "title": "Search Synonyms",
+        "description": "Map terms users type to expansions added to the search. Changes apply to search instantly.",
+        "noPermission": "You do not have permission to view this page.",
+        "new": "New Synonym",
+        "loadError": "Could not load synonyms.",
+        "empty": "No synonyms found.",
+        "filter": {
+            "locale": "Language",
+            "allLocales": "All languages",
+            "search": "Search",
+            "searchPlaceholder": "Search in term or expansions…"
+        },
+        "col": {
+            "locale": "Language",
+            "term": "Term",
+            "expansions": "Expansions",
+            "direction": "Direction",
+            "actions": "Actions"
+        },
+        "direction": {
+            "bi": "Bidirectional",
+            "uni": "One-way"
+        },
+        "form": {
+            "createTitle": "New Synonym",
+            "editTitle": "Edit Synonym",
+            "locale": "Language",
+            "term": "Term",
+            "termPlaceholder": "e.g. garderoba",
+            "termHint": "The word the user types. Language + term is unique.",
+            "expansions": "Expansions",
+            "expansionsPlaceholder": "Type and press Enter…",
+            "expansionsHint": "The expansion(s) added to the search. At least one required; multiple allowed.",
+            "bidirectional": "Bidirectional",
+            "bidirectionalHint": "If on, searching the expansion also searches the term (kola ↔ auto). If off, only term → expansion (reno → renault)."
+        },
+        "delete": {
+            "title": "Delete Synonym",
+            "body": "The synonym \"{{term}}\" will be deleted. This cannot be undone."
+        },
+        "note": {
+            "live": "Changes apply to search instantly (the backend refreshes its index on every save).",
+            "diacritics": "Diacritics don't matter: the backend normalizes spellings like \"pežo\"/\"pezo\"; write the term/expansion naturally.",
+            "direction": "Most slang/brand terms are one-way (reno → renault); equivalent words are made bidirectional (kola ↔ auto)."
+        },
+        "err": {
+            "termRequired": "Term is required.",
+            "duplicateTerm": "This term already exists for this language.",
+            "expansionsRequired": "At least one expansion is required.",
+            "invalidId": "Invalid record.",
+            "notFound": "Record not found.",
+            "generic": "Operation failed."
+        }
+    },
     "lena": {
         "chatTitle": "{{name}} Chats",
         "chatDescription": "{{name}} chat usage, cost and demand signals.",
@@ -2240,6 +2326,7 @@
         "staticPages": "Static Pages",
         "categories": "Categories",
         "featuredCategories": "Featured Categories",
+        "categoryMoveListings": "Move Listings",
         "slider": "Slider",
         "attributes": "Attributes",
         "users": "Users",
@@ -2264,6 +2351,7 @@
         "reports": "Reports",
         "reportReports": "Report Analytics",
         "attributeRequests": "Option Requests",
+        "searchSynonyms": "Search Synonyms",
         "messages": "Message Audit",
         "reviews": "Reviews",
         "compareAiReport": "{{name}} Report",
