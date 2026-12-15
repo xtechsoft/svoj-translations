@@ -2382,6 +2382,7 @@
         "roles": "Roles",
         "permissionsCatalog": "Permission Catalog",
         "apiKeys": "API Keys",
+        "search": "Search",
         "searchAnalytics": "Search Analytics",
         "staffPerformance": "Staff Performance",
         "seoOverview": "Overview",
