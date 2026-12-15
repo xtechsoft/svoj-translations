@@ -226,6 +226,9 @@
         "viewCount": "views",
         "soldBadge": "Sold",
         "soldNote": "This listing is sold. Contacting the seller is disabled.",
+        "expiredBadge": "Expired",
+        "expiredNote": "This listing has expired and is no longer active. Contacting the seller is disabled — see similar listings below.",
+        "expiredSimilar": "See similar listings",
         "notPublished": "This listing is not published",
         "editAction": "Edit"
     },

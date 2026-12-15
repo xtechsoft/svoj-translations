@@ -226,6 +226,9 @@
         "viewCount": "görüntülenme",
         "soldBadge": "Satıldı",
         "soldNote": "Bu ilan satıldı. Satıcıyla iletişim kapalı.",
+        "expiredBadge": "Süresi doldu",
+        "expiredNote": "Bu ilanın süresi doldu ve artık yayında değil. Satıcıyla iletişim kapalı — aşağıdaki benzer ilanlara göz atın.",
+        "expiredSimilar": "Benzer ilanları gör",
         "notPublished": "Bu ilan yayında değil",
         "editAction": "Düzenle"
     },

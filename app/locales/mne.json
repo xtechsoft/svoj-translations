@@ -226,6 +226,9 @@
         "viewCount": "pregleda",
         "soldBadge": "Prodato",
         "soldNote": "Ovaj oglas je prodat. Kontakt sa prodavcem nije moguć.",
+        "expiredBadge": "Istekao",
+        "expiredNote": "Ovaj oglas je istekao i više nije aktivan. Kontakt sa prodavcem nije moguć — pogledajte slične oglase ispod.",
+        "expiredSimilar": "Pogledaj slične oglase",
         "notPublished": "Ovaj oglas nije objavljen",
         "editAction": "Uredi"
     },
