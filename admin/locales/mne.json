@@ -2933,7 +2933,8 @@
             "category": "Kategorija",
             "subcategory": "Potkategorija {{n}}",
             "select": "Izaberite...",
-            "leafWarning": "Molimo izaberite do najniže (krajnje) kategorije."
+            "leafWarning": "Molimo izaberite do najniže (krajnje) kategorije.",
+            "leafOptional": "Po želji možete izabrati užu potkategoriju."
         },
         "catAttrs": {
             "title": "Karakteristike kategorije",

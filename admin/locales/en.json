@@ -2933,7 +2933,8 @@
             "category": "Category",
             "subcategory": "Subcategory {{n}}",
             "select": "Select...",
-            "leafWarning": "Please select down to the lowest (leaf) category."
+            "leafWarning": "Please select down to the lowest (leaf) category.",
+            "leafOptional": "You can optionally pick a more specific subcategory."
         },
         "catAttrs": {
             "title": "Category Attributes",

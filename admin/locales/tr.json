@@ -2933,7 +2933,8 @@
             "category": "Kategori",
             "subcategory": "Alt Kategori {{n}}",
             "select": "Seçiniz...",
-            "leafWarning": "Lütfen en alt (yaprak) kategoriye kadar seçim yapın."
+            "leafWarning": "Lütfen en alt (yaprak) kategoriye kadar seçim yapın.",
+            "leafOptional": "Dilerseniz daha alt kategori seçebilirsiniz."
         },
         "catAttrs": {
             "title": "Kategori Özellikleri",
