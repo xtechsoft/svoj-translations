@@ -2300,7 +2300,9 @@
     "header": {
         "user": "Kullanıcı",
         "selectLanguage": "Dil seçin",
-        "language": "Dil"
+        "language": "Dil",
+        "eventSoundOn": "Bildirim sesi: açık (yeni ilan/ödeme/şikayet/destek)",
+        "eventSoundOff": "Bildirim sesi: kapalı"
     },
     "nav": {
         "groups": {

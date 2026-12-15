@@ -2300,7 +2300,9 @@
     "header": {
         "user": "Korisnik",
         "selectLanguage": "Izaberi jezik",
-        "language": "Jezik"
+        "language": "Jezik",
+        "eventSoundOn": "Zvuk obavještenja: uključen (novi oglas/plaćanje/prijava/podrška)",
+        "eventSoundOff": "Zvuk obavještenja: isključen"
     },
     "nav": {
         "groups": {

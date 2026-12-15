@@ -2300,7 +2300,9 @@
     "header": {
         "user": "User",
         "selectLanguage": "Select language",
-        "language": "Language"
+        "language": "Language",
+        "eventSoundOn": "Notification sound: on (new listing/payment/complaint/support)",
+        "eventSoundOff": "Notification sound: off"
     },
     "nav": {
         "groups": {
