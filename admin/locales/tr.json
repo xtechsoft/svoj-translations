@@ -2383,6 +2383,7 @@
         "permissionsCatalog": "İzin Katalogu",
         "apiKeys": "API Anahtarları",
         "searchAnalytics": "Arama Analitiği",
+        "staffPerformance": "Personel Performans",
         "seoOverview": "Genel Bakış",
         "seoAnalytics": "Arama Terimleri",
         "seoListings": "İlan Performansı",
@@ -6465,6 +6466,33 @@
         "loadFailed": "Şablonlar yüklenemedi.",
         "saveFailed": "Kaydedilemedi.",
         "deleteFailed": "Silinemedi."
+    },
+    "staffPerf": {
+        "title": "Personel Performans",
+        "description": "Her yöneticinin panelde geçirdiği süre ve yaptığı iş (seçili aralık).",
+        "loadFailed": "Performans verisi yüklenemedi.",
+        "empty": "Kayıt yok.",
+        "superadmin": "Süper yönetici",
+        "day": "Gün",
+        "firstStart": "Başlangıç",
+        "noDays": "Bu aralıkta kayıt yok.",
+        "trendTitle": "Günlük aktif süre (dk)",
+        "detailTitle": "{{name}} — günlük kırılım",
+        "unit": {
+            "h": "s",
+            "m": "dk"
+        },
+        "col": {
+            "staff": "Personel",
+            "activeTime": "Panelde süre",
+            "lastSeen": "Son görülme",
+            "translation": "Çeviri",
+            "moderation": "İlan moderasyon",
+            "category": "Kategori",
+            "attribute": "Özellik",
+            "option": "Seçenek",
+            "total": "Toplam iş"
+        }
     },
     "listingFunnel": {
         "title": "İlan-verme hunisi",

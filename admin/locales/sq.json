@@ -2383,6 +2383,7 @@
         "permissionsCatalog": "Permission Catalog",
         "apiKeys": "API Keys",
         "searchAnalytics": "Search Analytics",
+        "staffPerformance": "Staff Performance",
         "seoOverview": "Overview",
         "seoAnalytics": "Search Terms",
         "seoListings": "Listing Performance",
@@ -6465,6 +6466,33 @@
         "loadFailed": "Could not load templates.",
         "saveFailed": "Could not save.",
         "deleteFailed": "Could not delete."
+    },
+    "staffPerf": {
+        "title": "Staff Performance",
+        "description": "Time each admin spent in the panel and work done (selected range).",
+        "loadFailed": "Could not load performance data.",
+        "empty": "No records.",
+        "superadmin": "Superadmin",
+        "day": "Day",
+        "firstStart": "Start",
+        "noDays": "No records in this range.",
+        "trendTitle": "Daily active time (min)",
+        "detailTitle": "{{name}} — daily breakdown",
+        "unit": {
+            "h": "h",
+            "m": "m"
+        },
+        "col": {
+            "staff": "Staff",
+            "activeTime": "Active time",
+            "lastSeen": "Last seen",
+            "translation": "Translation",
+            "moderation": "Listing moderation",
+            "category": "Category",
+            "attribute": "Attribute",
+            "option": "Option",
+            "total": "Total actions"
+        }
     },
     "listingFunnel": {
         "title": "Listing creation funnel",

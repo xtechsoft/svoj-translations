@@ -2383,6 +2383,7 @@
         "permissionsCatalog": "Katalog dozvola",
         "apiKeys": "API ključevi",
         "searchAnalytics": "Analitika pretrage",
+        "staffPerformance": "Učinak osoblja",
         "seoOverview": "Pregled",
         "seoAnalytics": "Pojmovi pretrage",
         "seoListings": "Učinak oglasa",
@@ -6465,6 +6466,33 @@
         "loadFailed": "Učitavanje šablona nije uspjelo.",
         "saveFailed": "Čuvanje nije uspjelo.",
         "deleteFailed": "Brisanje nije uspjelo."
+    },
+    "staffPerf": {
+        "title": "Učinak osoblja",
+        "description": "Vrijeme koje je svaki administrator proveo u panelu i obavljeni posao (izabrani period).",
+        "loadFailed": "Podaci o učinku se ne mogu učitati.",
+        "empty": "Nema zapisa.",
+        "superadmin": "Superadmin",
+        "day": "Dan",
+        "firstStart": "Početak",
+        "noDays": "Nema zapisa u ovom periodu.",
+        "trendTitle": "Dnevno aktivno vrijeme (min)",
+        "detailTitle": "{{name}} — dnevni pregled",
+        "unit": {
+            "h": "h",
+            "m": "min"
+        },
+        "col": {
+            "staff": "Osoblje",
+            "activeTime": "Aktivno vrijeme",
+            "lastSeen": "Zadnje viđen",
+            "translation": "Prevod",
+            "moderation": "Moderacija oglasa",
+            "category": "Kategorija",
+            "attribute": "Atribut",
+            "option": "Opcija",
+            "total": "Ukupno radnji"
+        }
     },
     "listingFunnel": {
         "title": "Lijevak objave oglasa",
