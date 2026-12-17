@@ -3015,5 +3015,8 @@
         "high": "Visok",
         "normal": "Normalno",
         "low": "Nizak"
+    },
+    "layoutPreview": {
+        "banner": "Pregled — nesačuvan raspored stranice. Vidi ga samo onaj ko ima ovaj link."
     }
 }

@@ -3015,5 +3015,8 @@
         "high": "High",
         "normal": "Normal",
         "low": "Low"
+    },
+    "layoutPreview": {
+        "banner": "Preview — unsaved page layout. Only people with this link can see it."
     }
 }

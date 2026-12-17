@@ -3015,5 +3015,8 @@
         "high": "Yüksek",
         "normal": "Normal",
         "low": "Düşük"
+    },
+    "layoutPreview": {
+        "banner": "Önizleme — kaydedilmemiş sayfa düzeni. Yalnız bu bağlantıyı açan görür."
     }
 }
