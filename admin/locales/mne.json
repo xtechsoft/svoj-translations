@@ -6517,6 +6517,7 @@
             "count": "{{n}} oglasa"
         },
         "list": {
+            "editDefault": "Uredi podrazumijevano",
             "title": "Rasporedi stranica",
             "description": "Upravljajte sekcijama kartica na stranicama sajta — koja kartica, gdje, kojim redom.",
             "newLayout": "Novi raspored",
@@ -6552,6 +6553,15 @@
             "selectCity": "Izaberite grad"
         },
         "editor": {
+            "inheritedFrom": "Ovaj obuhvat trenutno koristi raspored ‘{{scope}}’; kopija je ispod. Izmjene se čuvaju samo za ovaj obuhvat.",
+            "wholePageHint": "Ova lista je cijela stranica: sekcija koje nema ovdje neće se prikazati na sajtu.",
+            "startEmpty": "Počni prazno",
+            "saveConfirmTitle": "Prije čuvanja",
+            "saveConfirmBody": "Nakon čuvanja, na stranici će se prikazati samo kartice sa ove liste.",
+            "saveConfirmFirst": "Ova stranica trenutno prikazuje podrazumijevani izgled. Čuvanjem se podrazumijevane sekcije zamjenjuju ovom listom.",
+            "saveConfirmEmpty": "Nijedna kartica neće biti prikazana na stranici.",
+            "saveConfirmRemoved": "Ove sekcije će biti uklonjene sa stranice:",
+            "previewFirst": "Prvo pregledaj",
             "preview": "Pregled",
             "previewFailed": "Pregled se ne može kreirati.",
             "previewNoTarget": "Cilj pregleda se ne može odrediti.",

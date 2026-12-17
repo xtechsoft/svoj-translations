@@ -6517,6 +6517,7 @@
             "count": "{{n}} ilan"
         },
         "list": {
+            "editDefault": "Varsayılanı düzenle",
             "title": "Sayfa düzenleri",
             "description": "Sitedeki sayfaların kart bölümlerini yönetin — hangi kart, nerede, hangi sırada.",
             "newLayout": "Yeni düzen",
@@ -6552,6 +6553,15 @@
             "selectCity": "İl seçin"
         },
         "editor": {
+            "inheritedFrom": "Bu kapsam şu an ‘{{scope}}’ düzenini kullanıyor; aşağıda bir kopyası var. Değişiklikler yalnız bu kapsama kaydedilir.",
+            "wholePageHint": "Bu liste sayfanın tamamıdır: burada olmayan bölüm sitede görünmez.",
+            "startEmpty": "Boş başla",
+            "saveConfirmTitle": "Kaydetmeden önce",
+            "saveConfirmBody": "Bu düzen kaydedilince sayfada yalnız listedeki kartlar görünecek.",
+            "saveConfirmFirst": "Bu sayfa şu an varsayılan görünümde. Kaydedince varsayılan bölümlerin yerine bu liste geçer.",
+            "saveConfirmEmpty": "Sayfada hiç kart gösterilmeyecek.",
+            "saveConfirmRemoved": "Şu bölümler sayfadan kalkacak:",
+            "previewFirst": "Önce önizle",
             "preview": "Önizle",
             "previewFailed": "Önizleme oluşturulamadı.",
             "previewNoTarget": "Önizleme hedefi çözülemedi.",

@@ -6517,6 +6517,7 @@
             "count": "{{n}} listings"
         },
         "list": {
+            "editDefault": "Edit default",
             "title": "Page layouts",
             "description": "Manage the card sections of your site pages — which card, where, in what order.",
             "newLayout": "New layout",
@@ -6552,6 +6553,15 @@
             "selectCity": "Select province"
         },
         "editor": {
+            "inheritedFrom": "This scope currently uses the ‘{{scope}}’ layout; a copy is below. Changes are saved only to this scope.",
+            "wholePageHint": "This list is the whole page: a section not here won’t appear on the site.",
+            "startEmpty": "Start empty",
+            "saveConfirmTitle": "Before saving",
+            "saveConfirmBody": "Once saved, only the cards in this list will appear on the page.",
+            "saveConfirmFirst": "This page currently shows the default view. Saving replaces the default sections with this list.",
+            "saveConfirmEmpty": "No cards will be shown on the page.",
+            "saveConfirmRemoved": "These sections will be removed from the page:",
+            "previewFirst": "Preview first",
             "preview": "Preview",
             "previewFailed": "Could not create preview.",
             "previewNoTarget": "Could not resolve preview target.",
