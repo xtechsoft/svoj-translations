@@ -6556,6 +6556,7 @@
     },
     "pageLayout": {
         "row": {
+            "narrowListing": "Uska kolona {{cols}}: lista oglasa samo u širokoj koloni — premjesti ili ukloni.",
             "spilled": "{{n}} kartica premještena u zadnju kolonu.",
             "maxPerColumn": "Najviše 4 kartice po koloni.",
             "maxPerRow": "Najviše 8 kartica po redu.",

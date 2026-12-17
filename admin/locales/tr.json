@@ -6556,6 +6556,7 @@
     },
     "pageLayout": {
         "row": {
+            "narrowListing": "Dar sütun {{cols}}: sorgulu ilan listesi yalnız geniş sütunda — taşı ya da çıkar.",
             "spilled": "{{n}} kart son sütuna taşındı.",
             "maxPerColumn": "Sütun başına en çok 4 kart.",
             "maxPerRow": "Satır başına en çok 8 kart.",

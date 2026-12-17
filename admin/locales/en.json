@@ -6556,6 +6556,7 @@
     },
     "pageLayout": {
         "row": {
+            "narrowListing": "Narrow column {{cols}}: listing query only in a wide column — move or remove it.",
             "spilled": "{{n}} card(s) moved to the last column.",
             "maxPerColumn": "Up to 4 cards per column.",
             "maxPerRow": "Up to 8 cards per row.",
