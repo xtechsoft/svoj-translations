@@ -6029,7 +6029,7 @@
             "legalCompany": "Naziv firme",
             "legalTax": "Poreski podaci",
             "legalAddress": "Adresa",
-            "colorAccent": "Osnovna boja",
+            "colorAccent": "Akcentna boja",
             "colorAccentDark": "Osnovna boja (tamna/hover)",
             "colorDark": "Tamna pozadina",
             "colorLight": "Svijetla pozadina",
@@ -6555,6 +6555,28 @@
         }
     },
     "pageLayout": {
+        "row": {
+            "spilled": "{{n}} kartica premještena u zadnju kolonu.",
+            "maxPerColumn": "Najviše 4 kartice po koloni.",
+            "maxPerRow": "Najviše 8 kartica po redu.",
+            "listingWideOnly": "Lista oglasa samo u širokoj koloni.",
+            "column": "Kolona {{n}}",
+            "narrow": "uska",
+            "emptyColumn": "Prazno",
+            "addCard": "Kartica",
+            "noColumnTypes": "Nema odgovarajuće kartice za ovu kolonu.",
+            "settings": "Podešavanja reda",
+            "pickLayout": "Izaberi raspored kolona"
+        },
+        "hero": {
+            "splitNote": "Ova kartica je sada podijeljena na 3 kartice (dobrodošlica + slajder + CTA).",
+            "splitAction": "Pretvori u zasebne kartice"
+        },
+        "cta": {
+            "ph_heading": "Prodaješ?",
+            "ph_text": "Otvori prodavnicu i prodaji.",
+            "ph_button_label": "Otvori prodavnicu"
+        },
         "listing": {
             "group": "Lista",
             "total": "Ukupno {{n}} oglasa ({{c}} × {{r}})",
@@ -6618,6 +6640,7 @@
             "selectCity": "Izaberite grad"
         },
         "editor": {
+            "groupLayout": "Raspored",
             "inheritedFrom": "Ovaj obuhvat trenutno koristi raspored ‘{{scope}}’; kopija je ispod. Izmjene se čuvaju samo za ovaj obuhvat.",
             "wholePageHint": "Ova lista je cijela stranica: sekcija koje nema ovdje neće se prikazati na sajtu.",
             "startEmpty": "Počni prazno",
@@ -6698,6 +6721,12 @@
             "user": "Prijavljen"
         },
         "field": {
+            "subheading": "Podnaslov",
+            "show_city_select": "Izbor grada",
+            "show_category_chips": "Čipovi kategorija",
+            "preset": "Preset",
+            "gap": "Razmak kolona",
+            "mobile": "Mobilni redoslijed",
             "rows": "Redovi",
             "card_style": "Stil kartice",
             "image": "Slika",
@@ -6734,6 +6763,19 @@
             "radius_km": "Radijus (km)"
         },
         "enum": {
+            "store": "Prodavnica (Prodaješ?)",
+            "none": "Nema",
+            "accent": "Akcent",
+            "dark": "Tamna",
+            "light": "Svijetla",
+            "white": "Bijela",
+            "stretch": "Ista visina",
+            "start": "Vrh",
+            "stack": "Normalno",
+            "stack_reverse": "Obrnuto",
+            "small": "Malo",
+            "normal": "Normalno",
+            "large": "Veliko",
             "standard": "Standardno",
             "compact": "Kompaktno (manji tekst, naslov u jednom redu)",
             "image_only": "Samo slika",

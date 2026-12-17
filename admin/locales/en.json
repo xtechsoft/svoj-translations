@@ -6555,6 +6555,28 @@
         }
     },
     "pageLayout": {
+        "row": {
+            "spilled": "{{n}} card(s) moved to the last column.",
+            "maxPerColumn": "Up to 4 cards per column.",
+            "maxPerRow": "Up to 8 cards per row.",
+            "listingWideOnly": "Listing query only in a wide column.",
+            "column": "Column {{n}}",
+            "narrow": "narrow",
+            "emptyColumn": "Empty",
+            "addCard": "Card",
+            "noColumnTypes": "No card type fits this column.",
+            "settings": "Row settings",
+            "pickLayout": "Pick column layout"
+        },
+        "hero": {
+            "splitNote": "This card is now split into 3 separate cards (welcome + slider + CTA).",
+            "splitAction": "Convert to separate cards"
+        },
+        "cta": {
+            "ph_heading": "Are you a seller?",
+            "ph_text": "Open your store and sell.",
+            "ph_button_label": "Open store"
+        },
         "listing": {
             "group": "Listing",
             "total": "Total {{n}} listings ({{c}} × {{r}})",
@@ -6618,6 +6640,7 @@
             "selectCity": "Select province"
         },
         "editor": {
+            "groupLayout": "Layout",
             "inheritedFrom": "This scope currently uses the ‘{{scope}}’ layout; a copy is below. Changes are saved only to this scope.",
             "wholePageHint": "This list is the whole page: a section not here won’t appear on the site.",
             "startEmpty": "Start empty",
@@ -6698,6 +6721,12 @@
             "user": "Logged in"
         },
         "field": {
+            "subheading": "Subheading",
+            "show_city_select": "City selector",
+            "show_category_chips": "Category chips",
+            "preset": "Preset",
+            "gap": "Column gap",
+            "mobile": "Mobile order",
             "rows": "Rows",
             "card_style": "Card style",
             "image": "Image",
@@ -6734,6 +6763,19 @@
             "radius_km": "Radius (km)"
         },
         "enum": {
+            "store": "Store (Are you a seller?)",
+            "none": "None",
+            "accent": "Accent",
+            "dark": "Dark",
+            "light": "Light",
+            "white": "White",
+            "stretch": "Equal height",
+            "start": "Top",
+            "stack": "Normal",
+            "stack_reverse": "Reversed",
+            "small": "Small",
+            "normal": "Normal",
+            "large": "Large",
             "standard": "Standard",
             "compact": "Compact (smaller text, single-line title)",
             "image_only": "Image only",
