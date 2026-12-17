@@ -5930,6 +5930,60 @@
         }
     },
     "settings": {
+        "theme": {
+            "title": "Tema renkleri",
+            "description": "Sitenin renklerini rol bazında ayarlayın. Her alan isteğe bağlı; boşsa ana renklerden türetilir. Başarı/hata renkleri sabittir.",
+            "presets": "Hazır tema",
+            "presetEmpty": "Varsayılan (boş)",
+            "presetLight": "Açık header",
+            "presetDark": "Koyu header",
+            "resetAll": "Tümünü sıfırla",
+            "resetConfirm": "Tüm tema renkleri temizlenecek (varsayılana döner). Devam edilsin mi?",
+            "derived": "Türetilen değer",
+            "derivedValue": "Türetilen: {{v}}",
+            "clear": "Temizle",
+            "contrastTitle": "Kontrast",
+            "contrastBlocked": "Bazı yazı/zemin çiftleri okunmaz (kontrast < 4.5). Kaydetmeden düzeltin.",
+            "preview": "Önizleme",
+            "group": {
+                "header": "Header",
+                "primary": "Birincil buton",
+                "secondary": "İkincil buton",
+                "text": "Metin",
+                "surface": "Yüzeyler",
+                "badge": "Rozet",
+                "focus": "Odak"
+            },
+            "field": {
+                "header_bg": "Header zemini",
+                "header_text": "Header yazısı",
+                "primary_bg": "Birincil buton zemini",
+                "primary_text": "Birincil buton yazısı",
+                "primary_hover_bg": "Birincil buton hover zemini",
+                "secondary_bg": "İkincil buton zemini",
+                "secondary_text": "İkincil buton yazısı",
+                "heading_text": "Başlık rengi",
+                "body_text": "Gövde yazısı",
+                "link_text": "Bağlantı rengi",
+                "page_bg": "Sayfa zemini",
+                "card_bg": "Kart zemini",
+                "badge_bg": "Rozet zemini",
+                "badge_text": "Rozet yazısı",
+                "focus_ring": "Odak halkası"
+            },
+            "pv": {
+                "menu": "Menü",
+                "postAd": "İlan ver",
+                "primary": "Birincil",
+                "primaryHover": "Hover",
+                "secondary": "İkincil",
+                "cardTitle": "Örnek ilan",
+                "badge": "Öne çıkan",
+                "body": "Örnek kart metni ve",
+                "link": "bağlantı",
+                "focus": "Odak örneği"
+            }
+        },
         "cache": {
             "title": "Önbellek",
             "description": "Site önbelleğini temizleyin; yaptığınız değişiklikler hemen yansısın.",
@@ -5952,6 +6006,9 @@
             "note": "Yalnız başlatma (202) beklenir; işin kendisi arka planda sürer ve panelde takip edilmez."
         },
         "branding": {
+            "tabGeneral": "Genel",
+            "tabTheme": "Tema",
+            "deprecatedColorsNote": "‘Hover rengi’ ve ‘Ana renk koyu tonu’ artık kullanılmıyor — hover, Tema’dan ya da ana renkten otomatik türetilir.",
             "title": "Marka Ayarları",
             "description": "Marka adı, logo, renkler ve kurumsal bilgileri düzenleyin — değişiklikler anında yayına girer.",
             "readOnlyNotice": "Bu ayarları yalnızca görüntüleyebilirsiniz; düzenlemek için yetkiniz yok.",
@@ -6498,6 +6555,13 @@
         }
     },
     "pageLayout": {
+        "listing": {
+            "group": "Listeleme",
+            "total": "Toplam {{n}} ilan ({{c}} × {{r}})",
+            "compactHint": "5–6 sütunda sıkı kart daha okunaklıdır.",
+            "desktop": "Masaüstü",
+            "mobile": "Mobil"
+        },
         "imageHint": {
             "wide": "Önerilen 1600×530 · 2400×800’e kadar yükleyebilirsiniz",
             "standard": "Önerilen 1600×900",
@@ -6511,6 +6575,7 @@
             "large": "Fazla"
         },
         "summary": {
+            "grid": "{{c}}×{{r}} = {{n}}",
             "links": "{{n}} bağlantı",
             "currentCategory": "Bulunulan kategori",
             "currentCity": "Bulunulan şehir",
@@ -6633,6 +6698,8 @@
             "user": "Giriş yapmış"
         },
         "field": {
+            "rows": "Satır",
+            "card_style": "Kart stili",
             "image": "Görsel",
             "image_mobile": "Mobil görsel",
             "alt": "Alternatif metin",
@@ -6667,6 +6734,8 @@
             "radius_km": "Yarıçap (km)"
         },
         "enum": {
+            "standard": "Standart",
+            "compact": "Sıkı (küçük yazı, tek satır başlık)",
             "image_only": "Yalnız görsel",
             "overlay_dark": "Koyu bindirme",
             "overlay_light": "Açık bindirme",

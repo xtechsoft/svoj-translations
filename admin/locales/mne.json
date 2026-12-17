@@ -5930,6 +5930,60 @@
         }
     },
     "settings": {
+        "theme": {
+            "title": "Boje teme",
+            "description": "Podesite boje sajta po ulozi. Svako polje je opciono; prazno se izvodi iz akcentnih boja. Boje uspjeha/greške su fiksne.",
+            "presets": "Šablon",
+            "presetEmpty": "Podrazumijevano (prazno)",
+            "presetLight": "Svijetli header",
+            "presetDark": "Tamni header",
+            "resetAll": "Resetuj sve",
+            "resetConfirm": "Sve boje teme će biti obrisane (nazad na podrazumijevano). Nastaviti?",
+            "derived": "Izvedena vrijednost",
+            "derivedValue": "Izvedeno: {{v}}",
+            "clear": "Obriši",
+            "contrastTitle": "Kontrast",
+            "contrastBlocked": "Neki parovi teksta/pozadine su nečitki (kontrast < 4.5). Ispravite prije čuvanja.",
+            "preview": "Pregled",
+            "group": {
+                "header": "Header",
+                "primary": "Primarno dugme",
+                "secondary": "Sekundarno dugme",
+                "text": "Tekst",
+                "surface": "Površine",
+                "badge": "Oznaka",
+                "focus": "Fokus"
+            },
+            "field": {
+                "header_bg": "Pozadina header-a",
+                "header_text": "Tekst header-a",
+                "primary_bg": "Pozadina primarnog dugmeta",
+                "primary_text": "Tekst primarnog dugmeta",
+                "primary_hover_bg": "Hover pozadina primarnog",
+                "secondary_bg": "Pozadina sekundarnog dugmeta",
+                "secondary_text": "Tekst sekundarnog dugmeta",
+                "heading_text": "Boja naslova",
+                "body_text": "Tekst tijela",
+                "link_text": "Boja linka",
+                "page_bg": "Pozadina stranice",
+                "card_bg": "Pozadina kartice",
+                "badge_bg": "Pozadina oznake",
+                "badge_text": "Tekst oznake",
+                "focus_ring": "Prsten fokusa"
+            },
+            "pv": {
+                "menu": "Meni",
+                "postAd": "Postavi oglas",
+                "primary": "Primarno",
+                "primaryHover": "Hover",
+                "secondary": "Sekundarno",
+                "cardTitle": "Primjer oglasa",
+                "badge": "Izdvojeno",
+                "body": "Primjer teksta kartice i",
+                "link": "link",
+                "focus": "Primjer fokusa"
+            }
+        },
         "cache": {
             "title": "Keš",
             "description": "Očistite keš sajta da se vaše izmjene odmah vide.",
@@ -5952,6 +6006,9 @@
             "note": "Čeka se samo pokretanje (202); sam posao teče u pozadini i ne prati se u panelu."
         },
         "branding": {
+            "tabGeneral": "Opšte",
+            "tabTheme": "Tema",
+            "deprecatedColorsNote": "‘Hover boja’ i ‘Tamni akcenat’ se više ne koriste — hover se izvodi iz Teme ili akcentne boje.",
             "title": "Brend podešavanja",
             "description": "Uredite naziv brenda, logo, boje i pravne podatke — izmjene se odmah primjenjuju.",
             "readOnlyNotice": "Možete samo pregledati ova podešavanja; nemate dozvolu za izmjenu.",
@@ -6498,6 +6555,13 @@
         }
     },
     "pageLayout": {
+        "listing": {
+            "group": "Lista",
+            "total": "Ukupno {{n}} oglasa ({{c}} × {{r}})",
+            "compactHint": "Kompaktne kartice se bolje čitaju na 5–6 kolona.",
+            "desktop": "Desktop",
+            "mobile": "Mobilni"
+        },
         "imageHint": {
             "wide": "Preporučeno 1600×530 · možete otpremiti do 2400×800",
             "standard": "Preporučeno 1600×900",
@@ -6511,6 +6575,7 @@
             "large": "Veliki"
         },
         "summary": {
+            "grid": "{{c}}×{{r}} = {{n}}",
             "links": "{{n}} linkova",
             "currentCategory": "Trenutna kategorija",
             "currentCity": "Trenutni grad",
@@ -6633,6 +6698,8 @@
             "user": "Prijavljen"
         },
         "field": {
+            "rows": "Redovi",
+            "card_style": "Stil kartice",
             "image": "Slika",
             "image_mobile": "Mobilna slika",
             "alt": "Alternativni tekst",
@@ -6667,6 +6734,8 @@
             "radius_km": "Radijus (km)"
         },
         "enum": {
+            "standard": "Standardno",
+            "compact": "Kompaktno (manji tekst, naslov u jednom redu)",
             "image_only": "Samo slika",
             "overlay_dark": "Tamni preklop",
             "overlay_light": "Svijetli preklop",

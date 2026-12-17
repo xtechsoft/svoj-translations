@@ -5930,6 +5930,60 @@
         }
     },
     "settings": {
+        "theme": {
+            "title": "Theme colors",
+            "description": "Set site colors by role. Each field is optional; empty derives from the accent colors. Success/error colors are fixed.",
+            "presets": "Preset",
+            "presetEmpty": "Default (empty)",
+            "presetLight": "Light header",
+            "presetDark": "Dark header",
+            "resetAll": "Reset all",
+            "resetConfirm": "All theme colors will be cleared (back to default). Continue?",
+            "derived": "Derived value",
+            "derivedValue": "Derived: {{v}}",
+            "clear": "Clear",
+            "contrastTitle": "Contrast",
+            "contrastBlocked": "Some text/background pairs are unreadable (contrast < 4.5). Fix before saving.",
+            "preview": "Preview",
+            "group": {
+                "header": "Header",
+                "primary": "Primary button",
+                "secondary": "Secondary button",
+                "text": "Text",
+                "surface": "Surfaces",
+                "badge": "Badge",
+                "focus": "Focus"
+            },
+            "field": {
+                "header_bg": "Header background",
+                "header_text": "Header text",
+                "primary_bg": "Primary button bg",
+                "primary_text": "Primary button text",
+                "primary_hover_bg": "Primary hover bg",
+                "secondary_bg": "Secondary button bg",
+                "secondary_text": "Secondary button text",
+                "heading_text": "Heading color",
+                "body_text": "Body text",
+                "link_text": "Link color",
+                "page_bg": "Page background",
+                "card_bg": "Card background",
+                "badge_bg": "Badge background",
+                "badge_text": "Badge text",
+                "focus_ring": "Focus ring"
+            },
+            "pv": {
+                "menu": "Menu",
+                "postAd": "Post ad",
+                "primary": "Primary",
+                "primaryHover": "Hover",
+                "secondary": "Secondary",
+                "cardTitle": "Sample listing",
+                "badge": "Featured",
+                "body": "Sample card text and a",
+                "link": "link",
+                "focus": "Focus sample"
+            }
+        },
         "cache": {
             "title": "Cache",
             "description": "Clear the site cache so your changes reflect immediately.",
@@ -5952,6 +6006,9 @@
             "note": "Only the start (202) is awaited; the work itself runs in the background and is not tracked in the panel."
         },
         "branding": {
+            "tabGeneral": "General",
+            "tabTheme": "Theme",
+            "deprecatedColorsNote": "‘Hover color’ and ‘Accent dark’ are no longer used — hover is derived from the Theme or the accent color.",
             "title": "Branding",
             "description": "Edit brand name, logo, colors and corporate info — changes go live immediately.",
             "readOnlyNotice": "You can only view these settings; you lack permission to edit them.",
@@ -6498,6 +6555,13 @@
         }
     },
     "pageLayout": {
+        "listing": {
+            "group": "Listing",
+            "total": "Total {{n}} listings ({{c}} × {{r}})",
+            "compactHint": "Compact cards read better at 5–6 columns.",
+            "desktop": "Desktop",
+            "mobile": "Mobile"
+        },
         "imageHint": {
             "wide": "Recommended 1600×530 · you can upload up to 2400×800",
             "standard": "Recommended 1600×900",
@@ -6511,6 +6575,7 @@
             "large": "Large"
         },
         "summary": {
+            "grid": "{{c}}×{{r}} = {{n}}",
             "links": "{{n}} links",
             "currentCategory": "Current category",
             "currentCity": "Current city",
@@ -6633,6 +6698,8 @@
             "user": "Logged in"
         },
         "field": {
+            "rows": "Rows",
+            "card_style": "Card style",
             "image": "Image",
             "image_mobile": "Mobile image",
             "alt": "Alt text",
@@ -6667,6 +6734,8 @@
             "radius_km": "Radius (km)"
         },
         "enum": {
+            "standard": "Standard",
+            "compact": "Compact (smaller text, single-line title)",
             "image_only": "Image only",
             "overlay_dark": "Dark overlay",
             "overlay_light": "Light overlay",
