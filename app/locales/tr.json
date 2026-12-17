@@ -1150,7 +1150,17 @@
     "printListing": {
         "printBtn": "Yazdır",
         "backBtn": "İlanlarıma dön",
-        "error": "İlan bulunamadı veya onu yazdırma yetkiniz yok."
+        "error": "İlan bulunamadı veya onu yazdırma yetkiniz yok.",
+        "sheet": {
+            "ownerStamp": "SAHİBİNDEN",
+            "listingNo": "İlan no: {n}",
+            "negotiable": "Pazarlık payı var",
+            "contactFallback": "İletişim için {{siteDomain}} üzerindeki ilana bakın",
+            "contactPerson": "İletişim kişisi:",
+            "availableVia": "ulaşılabilir:",
+            "published": "İlan tarihi: {d}",
+            "qrNote": "Tüm fotoğraflar ve ilan detayları için kodu okutun"
+        }
     },
     "storeApprovedPopup": {
         "title": "Mağazan onaylandı! 🎉",

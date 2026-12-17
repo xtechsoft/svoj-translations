@@ -1150,7 +1150,17 @@
     "printListing": {
         "printBtn": "Print",
         "backBtn": "Back to my listings",
-        "error": "Listing not found or you don't have permission to print it."
+        "error": "Listing not found or you don't have permission to print it.",
+        "sheet": {
+            "ownerStamp": "FOR SALE BY OWNER",
+            "listingNo": "Listing no: {n}",
+            "negotiable": "Price negotiable",
+            "contactFallback": "Contact via the listing on {{siteDomain}}",
+            "contactPerson": "Contact person:",
+            "availableVia": "available on",
+            "published": "Listed on {d}",
+            "qrNote": "Scan the code for all photos and listing details"
+        }
     },
     "storeApprovedPopup": {
         "title": "Your store has been approved! 🎉",

@@ -1148,9 +1148,19 @@
         "printBtn": "Print"
     },
     "printListing": {
-        "printBtn": "Print",
-        "backBtn": "Back to my listings",
-        "error": "Listing not found or you don't have permission to print it."
+        "printBtn": "Printo",
+        "backBtn": "Kthehu te njoftimet e mia",
+        "error": "Njoftimi nuk u gjet ose nuk keni leje ta printoni.",
+        "sheet": {
+            "ownerStamp": "SHET PRONARI",
+            "listingNo": "Nr. i njoftimit: {n}",
+            "negotiable": "Çmimi i diskutueshëm",
+            "contactFallback": "Kontakt përmes njoftimit në {{siteDomain}}",
+            "contactPerson": "Personi i kontaktit:",
+            "availableVia": "i disponueshëm në",
+            "published": "Njoftimi u publikua më {d}",
+            "qrNote": "Skanoni kodin për të gjitha fotot dhe detajet e njoftimit"
+        }
     },
     "storeApprovedPopup": {
         "title": "Your store has been approved! 🎉",

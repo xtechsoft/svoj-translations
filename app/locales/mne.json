@@ -1150,7 +1150,17 @@
     "printListing": {
         "printBtn": "Štampaj",
         "backBtn": "Nazad na moje oglase",
-        "error": "Oglas nije pronađen ili nemate pravo da ga štampate."
+        "error": "Oglas nije pronađen ili nemate pravo da ga štampate.",
+        "sheet": {
+            "ownerStamp": "PRODAJE VLASNIK",
+            "listingNo": "Broj oglasa: {n}",
+            "negotiable": "Moguć dogovor",
+            "contactFallback": "Kontakt preko oglasa na {{siteDomain}}",
+            "contactPerson": "Kontakt osoba:",
+            "availableVia": "dostupno preko",
+            "published": "Oglas objavljen {d}",
+            "qrNote": "Skenirajte kod za sve fotografije i detalje oglasa"
+        }
     },
     "storeApprovedPopup": {
         "title": "Tvoja prodavnica je odobrena! 🎉",
