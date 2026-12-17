@@ -337,6 +337,7 @@
         "sq": "Arnavutça"
     },
     "common": {
+        "continue": "Devam",
         "loading": "Yükleniyor...",
         "save": "Kaydet",
         "saveAll": "Tümünü Kaydet",
@@ -2317,6 +2318,7 @@
         }
     },
     "nav": {
+        "pageLayouts": "Sayfa düzenleri",
         "groups": {
             "catalog": "Katalog",
             "content": "İçerik",
@@ -6493,6 +6495,122 @@
             "attribute": "Özellik",
             "option": "Seçenek",
             "total": "Toplam iş"
+        }
+    },
+    "pageLayout": {
+        "list": {
+            "title": "Sayfa düzenleri",
+            "description": "Sitedeki sayfaların kart bölümlerini yönetin — hangi kart, nerede, hangi sırada.",
+            "newLayout": "Yeni düzen",
+            "loadFailed": "Düzenler yüklenemedi.",
+            "empty": "Bu sayfa için kayıtlı düzen yok.",
+            "defaultNote": "Düzeni olmayan sayfa varsayılan görünümde gösterilir.",
+            "colScope": "Kapsam",
+            "colCards": "Kart",
+            "colUpdated": "Güncellenme",
+            "scopePrompt": "{{page}} için kapsam seçin."
+        },
+        "page": {
+            "home": "Anasayfa",
+            "category": "Kategori sayfaları",
+            "city": "Şehir sayfaları",
+            "listing": "İlan detayı",
+            "search": "Arama"
+        },
+        "slot": {
+            "main": "Ana alan",
+            "above_list": "Liste üstü",
+            "below_list": "Liste altı",
+            "below_content": "İçerik altı",
+            "below_results": "Sonuçların altı"
+        },
+        "scope": {
+            "global": "Tümü",
+            "allLabel": "Tüm {{page}}",
+            "allOption": "Tüm {{page}} (genel)",
+            "pickCategory": "Belirli kategori",
+            "pickCity": "Belirli il",
+            "categoryInherit": "Alt kategoriler bu düzeni kullanır (kendi düzenleri yoksa).",
+            "selectCity": "İl seçin"
+        },
+        "editor": {
+            "title": "Düzen düzenleyici",
+            "back": "Geri",
+            "history": "Geçmiş",
+            "deleteLayout": "Düzeni sil",
+            "viewSite": "Sayfayı sitede aç",
+            "loadFailed": "Düzen yüklenemedi.",
+            "saveFailed": "Kaydedilemedi.",
+            "deleteFailed": "Silinemedi.",
+            "validationError": "Bazı kartlarda hata var; işaretli alanları düzeltin.",
+            "savedHint": "Kaydedildi. Değişiklik ~1 dakika içinde sitede görünür.",
+            "conflict": "Bu düzeni bu sırada başka biri değiştirdi. Güncel hali yükleyip yeniden deneyin (kendi değişiklikleriniz kaybolur).",
+            "reloadLatest": "Güncel hali yükle",
+            "emptyDefaultHint": "Bu düzen boş. Varsayılan düzenden başlayabilirsiniz.",
+            "startFromDefault": "Varsayılandan başla",
+            "slotEmpty": "Bu alanda kart yok.",
+            "addCard": "Kart ekle",
+            "pickCard": "Kart türü seçin",
+            "unsupported": "Desteklenmeyen kart",
+            "inactive": "Pasif",
+            "expired": "Süresi doldu",
+            "scheduledFrom": "{{d}}’den",
+            "windowed": "Zamanlı",
+            "drag": "Sürükle",
+            "duplicate": "Kopyala",
+            "activate": "Aktifleştir",
+            "deactivate": "Pasifleştir",
+            "deleteConfirm": "Bu düzen silinecek; sayfa varsayılan görünümüne döner.",
+            "unsaved": "Kaydedilmemiş değişiklikler var.",
+            "discard": "Vazgeç"
+        },
+        "form": {
+            "title": "Başlık",
+            "titleHint": "Boş bırakılırsa kartın varsayılan başlığı kullanılır (dil başına, ≤120 karakter).",
+            "titlePlaceholder": "Varsayılan başlık",
+            "device": "Cihaz",
+            "audience": "Kitle",
+            "startAt": "Başlangıç",
+            "endAt": "Bitiş",
+            "active": "Aktif",
+            "dateOrder": "Bitiş, başlangıçtan sonra olmalı."
+        },
+        "device": {
+            "all": "Tümü",
+            "mobile": "Yalnız mobil",
+            "desktop": "Yalnız masaüstü"
+        },
+        "audience": {
+            "all": "Herkes",
+            "guest": "Ziyaretçi",
+            "user": "Giriş yapmış"
+        },
+        "field": {
+            "limit": "Adet",
+            "variant": "Tür",
+            "show_slider": "Slider göster",
+            "show_search": "Arama göster",
+            "source": "Kaynak",
+            "post_type": "İçerik türü",
+            "category_id": "Kategori",
+            "radius_km": "Yarıçap (km)"
+        },
+        "enum": {
+            "featured": "Öne çıkan",
+            "urgent": "Acil",
+            "global": "Genel",
+            "current_category": "Bu kategori",
+            "vodic": "Vodič",
+            "blog": "Blog"
+        },
+        "history": {
+            "title": "Sürüm geçmişi",
+            "loadFailed": "Geçmiş yüklenemedi.",
+            "restoreFailed": "Geri alınamadı.",
+            "empty": "Henüz sürüm yok.",
+            "version": "Sürüm {{n}}",
+            "restore": "Bu sürüme dön",
+            "sure": "Emin misiniz?"
         }
     },
     "listingFunnel": {

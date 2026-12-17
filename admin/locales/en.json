@@ -337,6 +337,7 @@
         "sq": "Albanian"
     },
     "common": {
+        "continue": "Continue",
         "loading": "Loading...",
         "save": "Save",
         "saveAll": "Save All",
@@ -2317,6 +2318,7 @@
         }
     },
     "nav": {
+        "pageLayouts": "Page layouts",
         "groups": {
             "catalog": "Catalog",
             "content": "Content",
@@ -6493,6 +6495,122 @@
             "attribute": "Attribute",
             "option": "Option",
             "total": "Total actions"
+        }
+    },
+    "pageLayout": {
+        "list": {
+            "title": "Page layouts",
+            "description": "Manage the card sections of your site pages — which card, where, in what order.",
+            "newLayout": "New layout",
+            "loadFailed": "Could not load layouts.",
+            "empty": "No saved layout for this page.",
+            "defaultNote": "A page without a layout shows its default view.",
+            "colScope": "Scope",
+            "colCards": "Cards",
+            "colUpdated": "Updated",
+            "scopePrompt": "Choose a scope for {{page}}."
+        },
+        "page": {
+            "home": "Home",
+            "category": "Category pages",
+            "city": "City pages",
+            "listing": "Listing detail",
+            "search": "Search"
+        },
+        "slot": {
+            "main": "Main area",
+            "above_list": "Above list",
+            "below_list": "Below list",
+            "below_content": "Below content",
+            "below_results": "Below results"
+        },
+        "scope": {
+            "global": "All",
+            "allLabel": "All {{page}}",
+            "allOption": "All {{page}} (global)",
+            "pickCategory": "Specific category",
+            "pickCity": "Specific province",
+            "categoryInherit": "Subcategories use this layout (unless they have their own).",
+            "selectCity": "Select province"
+        },
+        "editor": {
+            "title": "Layout editor",
+            "back": "Back",
+            "history": "History",
+            "deleteLayout": "Delete layout",
+            "viewSite": "Open page on site",
+            "loadFailed": "Could not load layout.",
+            "saveFailed": "Could not save.",
+            "deleteFailed": "Could not delete.",
+            "validationError": "Some cards have errors; fix the marked fields.",
+            "savedHint": "Saved. Changes appear on the site within ~1 minute.",
+            "conflict": "Someone else changed this layout in the meantime. Load the latest and try again (your changes will be lost).",
+            "reloadLatest": "Load latest",
+            "emptyDefaultHint": "This layout is empty. You can start from the default layout.",
+            "startFromDefault": "Start from default",
+            "slotEmpty": "No cards in this area.",
+            "addCard": "Add card",
+            "pickCard": "Pick a card type",
+            "unsupported": "Unsupported card",
+            "inactive": "Inactive",
+            "expired": "Expired",
+            "scheduledFrom": "From {{d}}",
+            "windowed": "Scheduled",
+            "drag": "Drag",
+            "duplicate": "Duplicate",
+            "activate": "Activate",
+            "deactivate": "Deactivate",
+            "deleteConfirm": "This layout will be deleted; the page returns to its default view.",
+            "unsaved": "You have unsaved changes.",
+            "discard": "Discard"
+        },
+        "form": {
+            "title": "Title",
+            "titleHint": "If left empty, the card’s default title is used (per language, ≤120 chars).",
+            "titlePlaceholder": "Default title",
+            "device": "Device",
+            "audience": "Audience",
+            "startAt": "Start",
+            "endAt": "End",
+            "active": "Active",
+            "dateOrder": "End must be after start."
+        },
+        "device": {
+            "all": "All",
+            "mobile": "Mobile only",
+            "desktop": "Desktop only"
+        },
+        "audience": {
+            "all": "Everyone",
+            "guest": "Guest",
+            "user": "Logged in"
+        },
+        "field": {
+            "limit": "Count",
+            "variant": "Variant",
+            "show_slider": "Show slider",
+            "show_search": "Show search",
+            "source": "Source",
+            "post_type": "Content type",
+            "category_id": "Category",
+            "radius_km": "Radius (km)"
+        },
+        "enum": {
+            "featured": "Featured",
+            "urgent": "Urgent",
+            "global": "Global",
+            "current_category": "Current category",
+            "vodic": "Guide",
+            "blog": "Blog"
+        },
+        "history": {
+            "title": "Version history",
+            "loadFailed": "Could not load history.",
+            "restoreFailed": "Could not restore.",
+            "empty": "No versions yet.",
+            "version": "Version {{n}}",
+            "restore": "Restore this version",
+            "sure": "Are you sure?"
         }
     },
     "listingFunnel": {

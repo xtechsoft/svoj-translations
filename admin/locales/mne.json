@@ -337,6 +337,7 @@
         "sq": "Shqip"
     },
     "common": {
+        "continue": "Nastavi",
         "loading": "Učitavanje...",
         "save": "Sačuvaj",
         "saveAll": "Sačuvaj sve",
@@ -2317,6 +2318,7 @@
         }
     },
     "nav": {
+        "pageLayouts": "Rasporedi stranica",
         "groups": {
             "catalog": "Katalog",
             "content": "Sadržaj",
@@ -6493,6 +6495,122 @@
             "attribute": "Atribut",
             "option": "Opcija",
             "total": "Ukupno radnji"
+        }
+    },
+    "pageLayout": {
+        "list": {
+            "title": "Rasporedi stranica",
+            "description": "Upravljajte sekcijama kartica na stranicama sajta — koja kartica, gdje, kojim redom.",
+            "newLayout": "Novi raspored",
+            "loadFailed": "Rasporedi se ne mogu učitati.",
+            "empty": "Nema sačuvanog rasporeda za ovu stranicu.",
+            "defaultNote": "Stranica bez rasporeda prikazuje podrazumijevani izgled.",
+            "colScope": "Obuhvat",
+            "colCards": "Kartice",
+            "colUpdated": "Ažurirano",
+            "scopePrompt": "Izaberite obuhvat za {{page}}."
+        },
+        "page": {
+            "home": "Početna",
+            "category": "Stranice kategorija",
+            "city": "Stranice gradova",
+            "listing": "Detalj oglasa",
+            "search": "Pretraga"
+        },
+        "slot": {
+            "main": "Glavna oblast",
+            "above_list": "Iznad liste",
+            "below_list": "Ispod liste",
+            "below_content": "Ispod sadržaja",
+            "below_results": "Ispod rezultata"
+        },
+        "scope": {
+            "global": "Sve",
+            "allLabel": "Sve {{page}}",
+            "allOption": "Sve {{page}} (globalno)",
+            "pickCategory": "Određena kategorija",
+            "pickCity": "Određeni grad",
+            "categoryInherit": "Potkategorije koriste ovaj raspored (osim ako imaju svoj).",
+            "selectCity": "Izaberite grad"
+        },
+        "editor": {
+            "title": "Uređivač rasporeda",
+            "back": "Nazad",
+            "history": "Istorija",
+            "deleteLayout": "Obriši raspored",
+            "viewSite": "Otvori stranicu na sajtu",
+            "loadFailed": "Raspored se ne može učitati.",
+            "saveFailed": "Čuvanje nije uspjelo.",
+            "deleteFailed": "Brisanje nije uspjelo.",
+            "validationError": "Neke kartice imaju greške; ispravite označena polja.",
+            "savedHint": "Sačuvano. Izmjene se pojavljuju na sajtu za ~1 minut.",
+            "conflict": "Neko je u međuvremenu izmijenio ovaj raspored. Učitajte najnoviju verziju i pokušajte ponovo (vaše izmjene će biti izgubljene).",
+            "reloadLatest": "Učitaj najnovije",
+            "emptyDefaultHint": "Ovaj raspored je prazan. Možete krenuti od podrazumijevanog rasporeda.",
+            "startFromDefault": "Kreni od podrazumijevanog",
+            "slotEmpty": "Nema kartica u ovoj oblasti.",
+            "addCard": "Dodaj karticu",
+            "pickCard": "Izaberite tip kartice",
+            "unsupported": "Nepodržana kartica",
+            "inactive": "Neaktivna",
+            "expired": "Isteklo",
+            "scheduledFrom": "Od {{d}}",
+            "windowed": "Zakazano",
+            "drag": "Prevuci",
+            "duplicate": "Dupliraj",
+            "activate": "Aktiviraj",
+            "deactivate": "Deaktiviraj",
+            "deleteConfirm": "Ovaj raspored će biti obrisan; stranica se vraća na podrazumijevani izgled.",
+            "unsaved": "Imate nesačuvane izmjene.",
+            "discard": "Odustani"
+        },
+        "form": {
+            "title": "Naslov",
+            "titleHint": "Ako ostane prazno, koristi se podrazumijevani naslov kartice (po jeziku, ≤120 znakova).",
+            "titlePlaceholder": "Podrazumijevani naslov",
+            "device": "Uređaj",
+            "audience": "Publika",
+            "startAt": "Početak",
+            "endAt": "Kraj",
+            "active": "Aktivno",
+            "dateOrder": "Kraj mora biti poslije početka."
+        },
+        "device": {
+            "all": "Sve",
+            "mobile": "Samo mobilni",
+            "desktop": "Samo desktop"
+        },
+        "audience": {
+            "all": "Svi",
+            "guest": "Posjetilac",
+            "user": "Prijavljen"
+        },
+        "field": {
+            "limit": "Broj",
+            "variant": "Varijanta",
+            "show_slider": "Prikaži slajder",
+            "show_search": "Prikaži pretragu",
+            "source": "Izvor",
+            "post_type": "Tip sadržaja",
+            "category_id": "Kategorija",
+            "radius_km": "Radijus (km)"
+        },
+        "enum": {
+            "featured": "Izdvojeno",
+            "urgent": "Hitno",
+            "global": "Globalno",
+            "current_category": "Ova kategorija",
+            "vodic": "Vodič",
+            "blog": "Blog"
+        },
+        "history": {
+            "title": "Istorija verzija",
+            "loadFailed": "Istorija se ne može učitati.",
+            "restoreFailed": "Vraćanje nije uspjelo.",
+            "empty": "Još nema verzija.",
+            "version": "Verzija {{n}}",
+            "restore": "Vrati ovu verziju",
+            "sure": "Jeste li sigurni?"
         }
     },
     "listingFunnel": {
