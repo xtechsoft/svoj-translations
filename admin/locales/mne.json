@@ -6498,6 +6498,12 @@
         }
     },
     "pageLayout": {
+        "imageHint": {
+            "wide": "Preporučeno 1600×530 · možete otpremiti do 2400×800",
+            "standard": "Preporučeno 1600×900",
+            "square": "Preporučeno 1080×1080",
+            "mobile": "Mobilna slika: 800×800"
+        },
         "spacing": {
             "none": "Nema",
             "small": "Mali",

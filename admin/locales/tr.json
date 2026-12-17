@@ -6498,6 +6498,12 @@
         }
     },
     "pageLayout": {
+        "imageHint": {
+            "wide": "Önerilen 1600×530 · 2400×800’e kadar yükleyebilirsiniz",
+            "standard": "Önerilen 1600×900",
+            "square": "Önerilen 1080×1080",
+            "mobile": "Mobil görsel: 800×800"
+        },
         "spacing": {
             "none": "Yok",
             "small": "Az",

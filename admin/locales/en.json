@@ -6498,6 +6498,12 @@
         }
     },
     "pageLayout": {
+        "imageHint": {
+            "wide": "Recommended 1600×530 · you can upload up to 2400×800",
+            "standard": "Recommended 1600×900",
+            "square": "Recommended 1080×1080",
+            "mobile": "Mobile image: 800×800"
+        },
         "spacing": {
             "none": "None",
             "small": "Small",
