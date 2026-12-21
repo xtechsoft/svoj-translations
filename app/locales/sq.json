@@ -1958,7 +1958,7 @@
     "listingGone": {
         "title": "Ky njoftim nuk është më i disponueshëm",
         "desc": "Mund të jetë shitur ose hequr.",
-        "searchPh": "Kërkoni ose shkruani nr. e njoftimit…",
+        "searchPh": "Kërko ose nr. i njoftimit…",
         "search": "KËRKO",
         "home": "Kthehu te kryefaqja",
         "browse": "SHIKONI NJOFTIMET E REJA",
@@ -2340,7 +2340,7 @@
         "taxId": "Numri tatimor (NIPT)",
         "vat": "Nr. i TVSH-së (opsional)",
         "email": "Emaili i faturimit (opsional)",
-        "emailPh": "Nëse lihet bosh, përdoret emaili i llogarisë",
+        "emailPh": "Bosh: emaili i llogarisë",
         "saved": "Të dhënat e faturimit u ruajtën."
     },
     "profileSettings": {
