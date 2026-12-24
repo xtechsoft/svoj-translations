@@ -2704,6 +2704,10 @@
         "unavailableMsg": "We are having a brief technical issue. Please try again in a moment.",
         "home": "Home"
     },
+    "payError": {
+        "network": "Connection lost. You can try again; you won't be charged twice.",
+        "unknown": "We couldn't confirm the result. Check your balance and transaction history before trying again."
+    },
     "messageError": {
         "daily": "You have reached your daily message limit. Verify your phone number to lift it.",
         "newConv": "You have started too many new conversations in a short time. Please try again later; you can keep replying in your existing conversations.",
