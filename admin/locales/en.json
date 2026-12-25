@@ -3567,6 +3567,7 @@
             "addQuotaPackage": "Add Quota Package",
             "addSubscription": "Add Subscription",
             "subscriptionStore": "Subscription (Store)",
+            "ownedStoreHint": "The store this user owns — goes to edit",
             "quotaPackages": "Quota Packages",
             "paymentCreatedConfirm": "Payment created, awaiting approval.\nReference: {{ref}}\n\nGo to the financial approval queue?",
             "promotionAdded": "Promotion added on behalf of the customer.",
@@ -4022,7 +4023,8 @@
         },
         "edit": {
             "title": "Store Management: {{name}}",
-            "headerInfo": "ID: #{{id}} - Owner ID: {{ownerId}}",
+            "headerInfoId": "ID: #{{id}}",
+            "owner": "Owner:",
             "notFound": "Store not found.",
             "updated": "Store updated.",
             "deleteConfirm": "This store will be PERMANENTLY deleted. Its profile, members, subscription and followers are removed; its listings return to the owner's personal listings. The owner's application is revoked, their role drops to Individual and they can re-apply for a store. This cannot be undone. Continue?",
