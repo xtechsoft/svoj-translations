@@ -1335,6 +1335,17 @@
         "msgHint": "You will get the reply in “Messages”.",
         "msgClose": "Close"
     },
+    "storeFollow": {
+        "follow": "Follow store",
+        "following": "Following",
+        "error": "The change was not saved. Please try again.",
+        "title": "Stores I follow",
+        "empty": "You are not following any stores yet.",
+        "browse": "Browse stores",
+        "listingsCount": "Active listings: {count}",
+        "unfollow": "Unfollow",
+        "loadError": "Stores could not be loaded right now. Refresh the page."
+    },
     "storeInvite": {
         "titleOwner": "Activate your store",
         "titleMember": "Accept the store invitation",
