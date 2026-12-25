@@ -1346,6 +1346,25 @@
         "unfollow": "Unfollow",
         "loadError": "Stores could not be loaded right now. Refresh the page."
     },
+    "storeFollowPrefs": {
+        "title": "Notifications from stores you follow",
+        "desc": "Choose how often you get the summary and what it includes.",
+        "frequency": "Frequency",
+        "off": "Off",
+        "daily": "Daily",
+        "weekly": "Weekly",
+        "offHint": "The summary is off. Your choices below are kept.",
+        "new": "New listings",
+        "drops": "Price drops",
+        "reactivated": "Relisted items",
+        "sold": "Number of sold listings",
+        "soldHint": "Added to other updates, never sent on its own.",
+        "saved": "Saved.",
+        "error": "The change was not saved. Please try again.",
+        "loadError": "Preferences could not be loaded right now.",
+        "retry": "Try again",
+        "link": "Notification preferences"
+    },
     "storeInvite": {
         "titleOwner": "Activate your store",
         "titleMember": "Accept the store invitation",
