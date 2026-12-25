@@ -3881,6 +3881,29 @@
             "empty": "No favorite listings.",
             "sold": "Sold"
         },
+        "followedStores": {
+            "title": "Followed Stores ({{n}})",
+            "loadFailed": "Could not load followed stores.",
+            "empty": "Not following any store.",
+            "activeListings": "{{n}} active listings",
+            "followedAt": "Following since {{date}}"
+        },
+        "digestPrefs": {
+            "title": "Store Follow Digest Preferences",
+            "loadFailed": "Could not load preferences.",
+            "frequency": "Frequency",
+            "freq": {
+                "off": "Off",
+                "daily": "Daily",
+                "weekly": "Weekly"
+            },
+            "signal": {
+                "new": "New listing",
+                "drops": "Price drop",
+                "reactivated": "Back in stock",
+                "sold": "Sold count"
+            }
+        },
         "blocked": {
             "title": "Blocked Users ({{n}})",
             "loadFailed": "List could not be loaded.",
@@ -4055,6 +4078,36 @@
             "active": "Active",
             "inactive": "Inactive",
             "suspended": "Suspended (Deleted)"
+        },
+        "followers": "Followers: {{n}}",
+        "engagement": {
+            "title": "Store Following",
+            "loadFailed": "Could not load store following data."
+        },
+        "topFollowed": {
+            "title": "Most Followed",
+            "empty": "No followed stores yet."
+        },
+        "digestStats": {
+            "totalFollowers": "Users with Followers",
+            "usersWithState": "With Digest State",
+            "digestedLast24h": "Digested in Last 24h",
+            "lastRun": "Last Run",
+            "neverRun": "Never run yet"
+        },
+        "prefsStats": {
+            "title": "Digest Preference Distribution",
+            "hint": "{{n}} users customized (defaults — daily + all signals on — don't appear in this distribution)",
+            "freqOff": "Off",
+            "freqDaily": "Daily",
+            "freqWeekly": "Weekly",
+            "signalOffCount": "{{n}} users turned off",
+            "signal": {
+                "new": "New listing",
+                "drops": "Price drop",
+                "reactivated": "Back in stock",
+                "sold": "Sold count"
+            }
         },
         "form": {
             "tabGeneral": "General Information",
