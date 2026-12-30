@@ -2859,8 +2859,6 @@
             "titlePlaceholder": "e.g. 2023 Model Laptop for Sale",
             "price": "Price",
             "currency": "Currency",
-            "currencyEur": "EUR (Euro)",
-            "currencyUsd": "USD (Dollar)",
             "priceTypeLabel": "Price type",
             "negotiable": "Negotiable",
             "priceFreeHint": "Free listing — no price shown.",
