@@ -5797,6 +5797,7 @@
         "purpose": {
             "phone_verification": "Phone verification",
             "draft_reminder": "Draft reminder",
+            "phone_verify_nudge": "Phone verification nudge",
             "manual": "Manual send",
             "wa_listing_approved": "WhatsApp · Listing approved",
             "wa_listing_rejected": "WhatsApp · Listing rejected",
