@@ -5607,7 +5607,16 @@
             "report_notice": "Report outcome",
             "support_reply": "Support reply",
             "draft_reminder": "Draft reminder",
-            "test": "Test"
+            "test": "Test",
+            "listing_expired": "Listing expired",
+            "listing_expired_subscription": "Listing expired (subscription)",
+            "store_invite": "Store invite",
+            "store_member_invite": "Store member invite (new)",
+            "store_member_confirm": "Store member invite (existing)",
+            "phone_verify_nudge": "Phone verification nudge",
+            "crm_daily_digest": "CRM daily digest",
+            "support_resolved": "Support request resolved",
+            "support_reply_notice": "Support request reply"
         },
         "messages": {
             "title": "Email Log",
