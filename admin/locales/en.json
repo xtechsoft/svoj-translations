@@ -5105,6 +5105,7 @@
             "nameConflict": "This name is already in use.",
             "systemLocked": "This system role's permissions cannot be changed; its name/description can only be changed by a superadmin.",
             "systemPermissionsLocked": "(system role — permissions fixed)",
+            "standardNameHint": "Standard role — its name is shown in the selected language automatically and can't be edited.",
             "invalidPermission": "Invalid permission key.",
             "saveFailed": "Could not save.",
             "loadFailed": "Could not load roles.",
