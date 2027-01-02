@@ -6140,7 +6140,8 @@
                 "currencyCodeFormat": "Enter a 3-letter ISO code (e.g. EUR).",
                 "currencySymbolLength": "At most 8 characters.",
                 "topupPositive": "Enter an amount greater than 0.",
-                "topupRange": "Min ≤ max ≤ 100,000,000."
+                "topupRange": "Min ≤ max ≤ 100,000,000.",
+                "lifetimeRange": "Enter a whole number within the allowed range."
             },
             "sectionCurrency": "Currency & Payments",
             "currencyHint": "Single currency; no conversion. The symbol is used in all amounts and the top-up form.",
@@ -6150,7 +6151,14 @@
             "currencySymbolHint": "e.g. €, дин, L",
             "minTopup": "Minimum top-up amount",
             "maxTopup": "Maximum top-up amount",
-            "topupKeepHint": "Leave a field empty (or 0) to keep the current value."
+            "topupKeepHint": "Leave a field empty (or 0) to keep the current value.",
+            "sectionListingLifetime": "Listing Lifetime",
+            "listingLifetimeHint": "New listings auto-expire this long after going live (calendar-aware: 'Month' = +1 calendar month). Leave empty to keep the current value.",
+            "listingLifetimeValue": "Duration",
+            "listingLifetimeUnit": "Unit",
+            "unitMonth": "Month(s)",
+            "unitDay": "Day(s)",
+            "listingLifetimePreview": "New listings expire {{value}} {{unit}} after going live."
         },
         "errorMessages": {
             "title": "Error Messages",
