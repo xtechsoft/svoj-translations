@@ -6141,7 +6141,7 @@
                 "currencySymbolLength": "At most 8 characters.",
                 "topupPositive": "Enter an amount greater than 0.",
                 "topupRange": "Min ≤ max ≤ 100,000,000.",
-                "lifetimeRange": "Enter a whole number within the allowed range."
+                "lifetimeRange": "Enter a whole number from 1 to 36."
             },
             "sectionCurrency": "Currency & Payments",
             "currencyHint": "Single currency; no conversion. The symbol is used in all amounts and the top-up form.",
